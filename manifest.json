@@ -1,0 +1,9 @@
+{
+  "name": "Wheel of Will",
+  "short_name": "WheelOfWill",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#121214",
+  "theme_color": "#1a1a1e",
+  "orientation": "portrait"
+}
